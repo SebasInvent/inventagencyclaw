@@ -11,10 +11,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Invent Agency Platform",
+    default: "Clientes de Invent Agency",
     template: "%s | Invent Agency",
   },
-  description: "Development on Demand - Plataforma de desarrollo de software bajo demanda",
+  description: "Acceso para clientes de Invent Agency.",
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({
